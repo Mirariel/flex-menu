@@ -43,8 +43,8 @@ header {
   font-size: 1.25rem;
 }
 
-.top-nav a{
-    padding: 8px 16px;
+.top-nav a {
+  padding: 8px 16px;
 }
 
 .contact-btn {
@@ -76,5 +76,6 @@ img {
   }
   .top-nav {
     justify-content: start;
+    margin: 10px;
   }
 }
